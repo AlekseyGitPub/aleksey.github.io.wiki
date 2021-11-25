@@ -1,10 +1,10 @@
 ### IDEF0 diagram
 #### Контекстная:
-![RAMUS_2_1](https://github.com/AlekseyGitPub/aleksey.github.io/blob/main/game/01_A0.png)
+![RAMUS_2_1](https://github.com/AlekseyGitPub/aleksey.github.io/blob/main/game/image/01_A0.png)
 
 ### На диаграмме изображен процесс создания анкеты-опроса для студентов
 #### Дочерняя диаграмма:
-![RAMUS_2_2](https://github.com/AlekseyGitPub/aleksey.github.io/blob/main/game/02_A0.png)
+![RAMUS_2_2](https://github.com/AlekseyGitPub/aleksey.github.io/blob/main/game/image/02_A0.png)
 
 **A1 - Входить в аккаунт**
 Пользователь получает на вход ресурсы (интернет...) и установки приложения (необходимые вводимые данные...) и на их основе выполняет вход в аккаунт.
@@ -16,7 +16,7 @@
 Пользователь получает на вход данные выбранного листа и установки приложения и на их основе приложение позволяет создать заметку.
 
 ### DFD-диаграмма (блок:Входить в аккаунт):
-![RAMUS_2_3](https://github.com/AlekseyGitPub/aleksey.github.io/blob/main/game/03_A1.png)
+![RAMUS_2_3](https://github.com/AlekseyGitPub/aleksey.github.io/blob/main/game/image/03_A1.png)
 
 ### Usecase diagram
 ![PLANTUML_2](https://github.com/AlekseyGitPub/aleksey.github.io/blob/main/lab2/fL4zIyD069vxl-8bamu5Vu18M-T2DkSZETlGD2UNAmvMQ5Lq4UheAWwkHOm4Q-9VUEyV-SHhItQ796-UZoTFtklbLXexcwOYdoJPXJHoIZAosj2Lw0naD1aPFSlYKvq2EXidLebEtnXzwP512Wc4siJAjA7hLjuiLv7CrRyJKtLkoMeooMXiAKwCYcoYC-7xXaSaSmhuZGlUSCtlU7u5.png)
